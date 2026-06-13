@@ -1,0 +1,68 @@
+{
+  "name": "Invoice",
+  "type": "object",
+  "properties": {
+    "invoice_number": {
+      "type": "string",
+      "description": "Invoice number"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client or vendor name"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Invoice amount"
+    },
+    "gst_amount": {
+      "type": "number",
+      "description": "GST amount"
+    },
+    "total_amount": {
+      "type": "number",
+      "description": "Total amount including GST"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "sales",
+        "purchase"
+      ],
+      "description": "Invoice type"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sent",
+        "paid",
+        "overdue",
+        "cancelled"
+      ],
+      "default": "draft"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "gst_rate": {
+      "type": "number",
+      "description": "GST rate percentage"
+    },
+    "hsn_code": {
+      "type": "string",
+      "description": "HSN/SAC code"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "client_name",
+    "amount",
+    "type",
+    "date"
+  ]
+}

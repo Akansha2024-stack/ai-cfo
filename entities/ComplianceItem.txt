@@ -1,0 +1,67 @@
+{
+  "name": "ComplianceItem",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Compliance item title"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "gst_filing",
+        "income_tax",
+        "tds",
+        "audit",
+        "roc_filing",
+        "pf_esi",
+        "other"
+      ],
+      "description": "Type of compliance"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Due date for the compliance"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "in_progress",
+        "completed",
+        "overdue"
+      ],
+      "default": "pending",
+      "description": "Current status"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "default": "medium",
+      "description": "Priority level"
+    },
+    "description": {
+      "type": "string",
+      "description": "Details about the compliance item"
+    },
+    "penalty_amount": {
+      "type": "number",
+      "description": "Potential penalty for non-compliance"
+    },
+    "assigned_to": {
+      "type": "string",
+      "description": "Person assigned to this task"
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "due_date"
+  ]
+}

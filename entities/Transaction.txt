@@ -1,0 +1,81 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "description": {
+      "type": "string",
+      "description": "Description of the transaction"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Transaction amount in INR"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "income",
+        "expense"
+      ],
+      "description": "Type of transaction"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "sales",
+        "services",
+        "investments",
+        "salary",
+        "rent",
+        "utilities",
+        "marketing",
+        "supplies",
+        "taxes",
+        "insurance",
+        "travel",
+        "other"
+      ],
+      "description": "Category of transaction"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Transaction date"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cash",
+        "bank_transfer",
+        "upi",
+        "credit_card",
+        "cheque"
+      ],
+      "description": "Payment method used"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "pending",
+        "failed"
+      ],
+      "default": "completed",
+      "description": "Transaction status"
+    },
+    "reference_number": {
+      "type": "string",
+      "description": "Reference or invoice number"
+    },
+    "party_name": {
+      "type": "string",
+      "description": "Name of the other party"
+    }
+  },
+  "required": [
+    "description",
+    "amount",
+    "type",
+    "category",
+    "date"
+  ]
+}

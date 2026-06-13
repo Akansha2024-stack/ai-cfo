@@ -1,0 +1,174 @@
+{
+  "name": "MCAMonthlyReport",
+  "type": "object",
+  "properties": {
+    "month": {
+      "type": "string",
+      "description": "Month name (e.g., January 2026)"
+    },
+    "year": {
+      "type": "number",
+      "description": "Year of the report"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "As-on date of the report"
+    },
+    "total_registered_companies": {
+      "type": "number",
+      "description": "Total registered companies in India"
+    },
+    "active_companies": {
+      "type": "number",
+      "description": "Total active companies"
+    },
+    "closed_companies": {
+      "type": "number",
+      "description": "Total closed companies"
+    },
+    "dormant_companies": {
+      "type": "number",
+      "description": "Companies lying dormant u/s 455"
+    },
+    "companies_under_liquidation": {
+      "type": "number",
+      "description": "Companies under liquidation"
+    },
+    "companies_striking_off": {
+      "type": "number",
+      "description": "Companies under process of striking off"
+    },
+    "naef_companies": {
+      "type": "number",
+      "description": "Not available for e-filing (NAEF)"
+    },
+    "new_companies_registered": {
+      "type": "number",
+      "description": "New companies registered during the month"
+    },
+    "new_companies_paid_up_capital_crore": {
+      "type": "number",
+      "description": "Paid-up capital of new registrations in Rs Crore"
+    },
+    "new_din_registered": {
+      "type": "number",
+      "description": "New Director Identification Numbers registered"
+    },
+    "new_din_male_pct": {
+      "type": "number",
+      "description": "Percentage of new DINs that are male"
+    },
+    "new_din_female_pct": {
+      "type": "number",
+      "description": "Percentage of new DINs that are female"
+    },
+    "active_opc_count": {
+      "type": "number",
+      "description": "Total active One Person Companies"
+    },
+    "active_opc_paid_up_capital_crore": {
+      "type": "number",
+      "description": "Paid-up capital of active OPCs in Rs Crore"
+    },
+    "new_opc_registered": {
+      "type": "number",
+      "description": "New OPCs registered during the month"
+    },
+    "active_llp_count": {
+      "type": "number",
+      "description": "Total active LLPs"
+    },
+    "new_llp_quarter": {
+      "type": "number",
+      "description": "New active LLPs added during the quarter"
+    },
+    "active_foreign_companies": {
+      "type": "number",
+      "description": "Total active foreign companies"
+    },
+    "total_foreign_companies": {
+      "type": "number",
+      "description": "Total registered foreign companies"
+    },
+    "top_state_1": {
+      "type": "string",
+      "description": "State with highest active companies"
+    },
+    "top_state_1_pct": {
+      "type": "number",
+      "description": "Percentage share of top state"
+    },
+    "top_state_2": {
+      "type": "string",
+      "description": "Second state with highest active companies"
+    },
+    "top_state_2_pct": {
+      "type": "number",
+      "description": "Percentage share of second state"
+    },
+    "top_state_3": {
+      "type": "string",
+      "description": "Third state with highest active companies"
+    },
+    "top_state_3_pct": {
+      "type": "number",
+      "description": "Percentage share of third state"
+    },
+    "active_companies_limited_by_shares": {
+      "type": "number"
+    },
+    "active_companies_limited_by_guarantee": {
+      "type": "number"
+    },
+    "active_unlimited_companies": {
+      "type": "number"
+    },
+    "active_public_limited": {
+      "type": "number"
+    },
+    "active_private_limited": {
+      "type": "number"
+    },
+    "active_opc_in_active": {
+      "type": "number",
+      "description": "OPCs counted within active private limited"
+    },
+    "active_listed_companies": {
+      "type": "number"
+    },
+    "sector_business_services": {
+      "type": "number",
+      "description": "Active companies in Business Services sector"
+    },
+    "sector_manufacturing": {
+      "type": "number",
+      "description": "Active companies in Manufacturing sector"
+    },
+    "sector_cp_social_services": {
+      "type": "number",
+      "description": "Active companies in Community, Personal & Social Services"
+    },
+    "sector_trading": {
+      "type": "number",
+      "description": "Active companies in Trading sector"
+    },
+    "sector_construction": {
+      "type": "number",
+      "description": "Active companies in Construction sector"
+    },
+    "total_paid_up_capital_crore": {
+      "type": "number",
+      "description": "Total paid-up capital of all active companies in Rs Crore"
+    },
+    "source_pdf_url": {
+      "type": "string",
+      "description": "URL of the source PDF report"
+    }
+  },
+  "required": [
+    "month",
+    "year",
+    "report_date"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "FraudAlert",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Alert title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Details of the detected anomaly"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "description": "Risk severity"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "investigating",
+        "resolved",
+        "false_positive"
+      ],
+      "default": "open",
+      "description": "Alert status"
+    },
+    "amount_involved": {
+      "type": "number",
+      "description": "Amount involved in the suspicious transaction"
+    },
+    "detection_type": {
+      "type": "string",
+      "enum": [
+        "unusual_amount",
+        "unusual_frequency",
+        "unusual_vendor",
+        "duplicate_transaction",
+        "unauthorized_access",
+        "pattern_anomaly"
+      ],
+      "description": "Type of anomaly detected"
+    },
+    "related_transaction_id": {
+      "type": "string",
+      "description": "ID of related transaction"
+    }
+  },
+  "required": [
+    "title",
+    "risk_level"
+  ]
+}
